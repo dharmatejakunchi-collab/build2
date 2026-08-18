@@ -1,0 +1,10 @@
+{
+  "name": "Remix Campus Buzz",
+  "description": "Campus coordination and social hub with intent-driven hashtag feeds, live group chats for food/cab splitting, official club announcements, interactive event calendar, and anonymous complaints with administrative moderation.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
